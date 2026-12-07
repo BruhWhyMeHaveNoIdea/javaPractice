@@ -1,9 +1,9 @@
-package fprac;
+package prac1;
 
 import java.util.Scanner;
 import java.util.Arrays;
 
-public class Main {
+public class task4 {
     public static void main(String[] args) {
         System.out.println("Вычисление площади на основе трех сторон.");
         System.out.println("Введите три стороны.");

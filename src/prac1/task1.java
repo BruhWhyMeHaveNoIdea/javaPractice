@@ -1,6 +1,6 @@
-package fprac;
+package prac1;
 
-public class Main {
+public class task1 {
     public static void main(String[] args) {
         byte g = 1;
         String b = "8282";
